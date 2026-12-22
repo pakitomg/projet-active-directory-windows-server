@@ -1,4 +1,4 @@
-# Projet Windows Server 2022 — Administration système et services d'infrastructure
+# Projet Windows Server 2022 - Administration système et services d'infrastructure
 
 ## Présentation du projet
 
