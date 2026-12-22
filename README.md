@@ -60,14 +60,6 @@ Les opérations de validation documentées comprennent notamment :
 - `captures/` : captures extraites des documents, classées par thème.
 - `configurations/` : emplacement pour ajouter les exports et configurations réellement utilisés.
 
-## Améliorations possibles
-
-- Ajouter un schéma réseau et une vue logique des machines virtuelles.
-- Ajouter des exports de GPO et des commandes de vérification.
-- Documenter les tests avec le contexte, le résultat attendu et le résultat obtenu.
-- Ajouter une procédure de restauration complète et des tests périodiques.
-- Renforcer la sécurité des comptes d'administration et documenter le principe du moindre privilège.
-- Ajouter une supervision et une centralisation des journaux.
 
 ## Conclusion
 
